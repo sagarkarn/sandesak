@@ -1,0 +1,66 @@
+[
+  {
+    "email": "john.doe@example.com",
+    "first_name": "John",
+    "last_name": "Doe",
+    "subscriber_list_id": 1,
+    "custom_fields": {"company": "Tech Corp", "interests": ["technology", "marketing"]},
+    "status": "active"
+  },
+  {
+    "email": "jane.smith@example.com",
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "subscriber_list_id": 1,
+    "custom_fields": {"company": "Design Studio", "interests": ["design", "art"]},
+    "status": "active"
+  },
+  {
+    "email": "mike.johnson@example.com",
+    "first_name": "Mike",
+    "last_name": "Johnson",
+    "subscriber_list_id": 1,
+    "custom_fields": {"company": "Marketing Inc", "interests": ["marketing", "sales"]},
+    "status": "active"
+  },
+  {
+    "email": "sarah.wilson@example.com",
+    "first_name": "Sarah",
+    "last_name": "Wilson",
+    "subscriber_list_id": 1,
+    "custom_fields": {"company": "Consulting LLC", "interests": ["consulting", "business"]},
+    "status": "active"
+  },
+  {
+    "email": "david.brown@example.com",
+    "first_name": "David",
+    "last_name": "Brown",
+    "subscriber_list_id": 1,
+    "custom_fields": {"company": "Finance Group", "interests": ["finance", "investing"]},
+    "status": "active"
+  },
+  {
+    "email": "lisa.davis@example.com",
+    "first_name": "Lisa",
+    "last_name": "Davis",
+    "subscriber_list_id": 1,
+    "custom_fields": {"company": "Healthcare Plus", "interests": ["healthcare", "wellness"]},
+    "status": "active"
+  },
+  {
+    "email": "chris.miller@example.com",
+    "first_name": "Chris",
+    "last_name": "Miller",
+    "subscriber_list_id": 1,
+    "custom_fields": {"company": "Education Hub", "interests": ["education", "teaching"]},
+    "status": "active"
+  },
+  {
+    "email": "amy.taylor@example.com",
+    "first_name": "Amy",
+    "last_name": "Taylor",
+    "subscriber_list_id": 1,
+    "custom_fields": {"company": "Retail Store", "interests": ["retail", "shopping"]},
+    "status": "active"
+  }
+]
